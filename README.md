@@ -13,6 +13,7 @@ I have worked in IT for 18 years, much of it in enterprise architecture. I have 
 
 ## Projects
 
+- [eu-ai-act-rego](https://github.com/sj-ux-ea/eu-ai-act-rego): checks what a team declares about its AI system against EU AI Act and Indian DPDP rules
 - [vedic-life-planning](https://github.com/sj-ux-ea/vedic-life-planning): works out a Vedic birth chart and dasha dates in Python
 
 ## Courses
